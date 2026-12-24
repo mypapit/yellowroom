@@ -15,7 +15,7 @@ You are not alone while you look. The pocong is a ghost from Malay and Indonesia
 - **A worn-out office.** Expect gritty wallpaper, flickering fluorescent tubes, fallen lamps with bloom and lens flare, leaking washrooms, and early-2000s CRT monitors that sometimes show a blue error screen.
 - **Touch controls.** The left thumb walks and the right thumb looks. Sprint with the runner button or two flicks forward. The use button changes its icon to match what is in front of you.
 - **Adjustable graphics.** There are four detail levels, from Low to Ultra, and a choice of 60 or 120 frames per second on phones that support it.
-- **Private and offline.** The game has no adverts, asks for no permissions and needs no internet connection.
+- **Offline.** The game needs no internet connection.
 
 The game contains a frightening figure, sudden scares and flickering lights.
 
