@@ -1,0 +1,4 @@
+// png_check.js FILES... : tags each PNG as sRGB if it is not tagged yet, then prints what the file really holds
+const fs=require('fs'),z=require('zlib');for(const f of process.argv.slice(2)){let b=fs.readFileSync(f);const ch=()=>{let o=8,r=[];while(o<b.length){const n=b.readUInt32BE(o);r.push([b.toString('latin1',o+4,o+8),o,n]);o+=12+n}return r}
+let c=ch();if(!c.some(x=>x[0]=='sRGB'||x[0]=='iCCP')){const d=Buffer.from([115,82,71,66,0]),k=Buffer.alloc(13);k.writeUInt32BE(1);d.copy(k,4);k.writeUInt32BE(z.crc32(d),9);b=Buffer.concat([b.subarray(0,33),k,b.subarray(33)]);fs.writeFileSync(f,b);c=ch()}
+console.log(f,b.readUInt32BE(16)+'x'+b.readUInt32BE(20),'bits/channel',b[24],'channels',{2:'RGB, no alpha',6:'RGBA'}[b[25]]||b[25],'tRNS',c.some(x=>x[0]=='tRNS'),(b.length/1024).toFixed(0)+' KB',[...new Set(c.map(x=>x[0]))].join(','))}

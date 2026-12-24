@@ -1,0 +1,8 @@
+01 Pekerja pejabat berdepan pocong di koridor kuning usang yang diterangi lampu jatuh
+02 Mesej menunjukkan tanda kedua daripada tiga telah ditemui di dewan dengan monitor menyala
+03 Monitor lama memaparkan skrin ralat biru di atas meja, dengan pintu hijau di belakangnya
+04 Pekerja berlari di koridor gelap ketika mesej merah memberi amaran ada sesuatu yang melompat
+05 Pintu keluar hijau di hujung koridor dengan mesej bahawa kuncinya telah dibuka
+06 Tandas berjubin kotor dengan dua sinki, cermin pecah dan lopak air yang gelap
+07 Lampu jatuh menyala di lantai dewan akaun, dengan tanda bertulis pada dinding
+08 Pocong dari jarak dekat, berbalut kain kafan dengan muka gelap dan cengkung

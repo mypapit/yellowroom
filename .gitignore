@@ -1,0 +1,48 @@
+# Signing secrets: never commit these
+signing.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pepk
+*.pem
+*.key
+
+# Built apps and bundles
+*.apk
+*.aab
+*.apks
+*.idsig
+
+# Android and Gradle intermediates
+.gradle/
+.kotlin/
+.cxx/
+build/
+local.properties
+*.class
+*.dex
+*.hprof
+
+# Working output of the art and test tools (final models live in android/app/src/main/assets)
+android/tools/out/
+__pycache__/
+*.pyc
+*.blend1
+*.bak
+*.log
+
+# Editors and operating systems
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Left out of the repository on purpose; these files stay on this computer
+backup/
+android/dist/*
+!android/dist/store/
+android/tools/blender/DroidSansMono.ttf

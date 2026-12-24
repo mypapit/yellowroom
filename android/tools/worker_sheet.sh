@@ -1,0 +1,1 @@
+cd "$(dirname "$0")/out"; for i in worker/p_*.png; do cp $i w_$(basename $i); done; bash ../sheet.sh sh 480 4 w_p_front w_p_back w_p_face w_p_chest w_p_walk0 w_p_walk1 w_p_walk2 w_p_walk3 w_p_run0 w_p_run1 w_p_run2 w_p_run3

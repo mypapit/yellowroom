@@ -1,0 +1,3 @@
+# source me: t "TEXT" taps a button by its label, c name takes a picture
+export MSYS_NO_PATHCONV=1; A="$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe"; s(){ "$A" -s emulator-5554 shell "$@"; }; c(){ "$A" -s emulator-5554 exec-out screencap -p > tools/out/$1.png; }
+t(){ s uiautomator dump /sdcard/u.xml > /dev/null 2>&1; local b=$("$A" -s emulator-5554 exec-out cat /sdcard/u.xml | tr '>' '\n' | grep -F "text=\"$1" | head -1 | sed -E 's/.*bounds="\[([0-9]+),([0-9]+)\]\[([0-9]+),([0-9]+)\]".*/\1 \2 \3 \4/'); [ -z "$b" ] && { echo "no '$1'"; return 1; }; set -- "$1" $b; s input tap $((($2+$4)/2)) $((($3+$5)/2)); sleep ${W:-.7}; }

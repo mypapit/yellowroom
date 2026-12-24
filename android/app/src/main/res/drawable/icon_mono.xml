@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed icon: the shroud with its knot, neck tie and face cut out, so it still reads in one colour. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M41.5,23.5 Q45,25.5 48,23.2 Q51,25.5 54,23.5 Q57,25.5 60,23.2 Q63,25.5 66,23.5 Q63,30 59.8,35.2 L48.2,35.2 Q45,30 41.5,23.5 Z" />
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd" android:pathData="M48.2,37.4 L59.8,37.4 Q70,44 70,57 Q70,67 67.4,76.6 L40.6,76.6 Q38,67 38,57 Q38,44 48.2,37.4 Z M54,47.5 C47.5,47.5 43,54 43,61.5 C43,68.5 48.5,74 54,74 C59.500,74 65,68.5 65,61.5 C65,54 60.500,47.5 54,47.5 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M46.300,59.5 a3,3.300 0 1,0 6,0 a3,3.300 0 1,0 -6,0 Z M55.700,59.5 a3,3.300 0 1,0 6,0 a3,3.300 0 1,0 -6,0 Z M51.400,68 a2.600,3.400 0 1,0 5.200,0 a2.600,3.400 0 1,0 -5.200,0 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M40.600,78.800 L67.400,78.800 Q79,84 80,94 L80,108 L28,108 L28,94 Q29,84 40.600,78.800 Z" />
+</vector>
